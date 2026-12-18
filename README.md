@@ -40,12 +40,7 @@ footer{text-align:center;color:#66766e;font-size:12px;padding:20px}
 <h2 style="margin-top:20px">Foto Kehadiran</h2>
 <div class="camera">
  <div><video id="video" autoplay playsinline muted></video><div class="actions"><button type="button" id="startCamera">Aktifkan Kamera</button><button type="button" id="takePhoto" class="secondary" disabled>Ambil Foto</button></div><
-<div>
-  <div id="preview" class="preview">
-    Foto akan tampil di sini
-  </div>
-
-  <p class="note"> Pilih foto kehadiran dari galeri atau file perangkat Android.</p><input id="photoFile"type="file"accept="image/*"></div>
+ <div><div id="preview" class="preview">Foto akan tampil di sini</div><p class="note">Pilih foto kehadiran dari galeri atau file perangkat Android.</p><input id="photoFile" type="file" accept="image/*></div>
 </div>
 <div class="actions"><button type="button" id="save">Simpan Absensi</button><button type="button" class="secondary" id="reset">Bersihkan Form</button></div>
 <p class="note">Tanggal dan waktu dicatat otomatis mengikuti jam perangkat.</p>
