@@ -33,7 +33,7 @@ footer{text-align:center;color:#66766e;font-size:12px;padding:20px}
 <div class="grid">
  <div><label for="nip">NIP / NIK *</label><input id="nip" type="text" inputmode="numeric" autocomplete="off" placeholder="Masukkan NIP, lalu tunggu data pegawai"><div id="lookupStatus" class="status"></div></div>
  <div><label for="nama">Nama Pegawai</label><input id="nama" type="text" readonly placeholder="Terisi otomatis dari Google Sheets"></div>
- <div><label for="unit">Unit / Ruangan</label><input id="unit" type="text" readonly placeholder="Terisi otomatis dari Google Sheets"></div>
+ <div><label for="unit">Jabatan</label><input id="unit" type="text" readonly placeholder="Terisi otomatis dari Google Sheets"></div>
  <div><label for="status">Jenis Absensi *</label><select id="status"><option>Masuk</option><option>Pulang</option><option>Dinas Luar</option></select></div>
 </div>
 <p class="note">Masukkan NIP/NIK yang terdaftar pada Google Sheets. Nama dan unit akan terisi otomatis. Pastikan NIP/NIK sesuai dengan data master pegawai.</p>
