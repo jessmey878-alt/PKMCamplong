@@ -44,11 +44,9 @@ footer{text-align:center;color:#66766e;font-size:12px;padding:20px}
   <div id="preview" class="preview">
     Foto akan tampil di sini
   </div>
-
   <p class="note">
     Pilih foto kehadiran dari galeri atau file perangkat Android.
   </p>
-
   <input
     id="photoFile"
     type="file"
